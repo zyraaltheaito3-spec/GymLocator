@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "882230825715",
+    "project_id": "gym-locator-14d69",
+    "storage_bucket": "gym-locator-14d69.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:882230825715:android:98592b11eca77988cfdd86",
+        "android_client_info": {
+          "package_name": "com.bobis.gymlocator"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "882230825715-9p29g8lfehr3c7gnpvln98id6hgbjcb5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bobis.gymlocator",
+            "certificate_hash": "ee312f57c14772f364afc0563feabbe5c87f49f6"
+          }
+        },
+        {
+          "client_id": "882230825715-j0iqu7giijkfpgj1iigla038s8jdm84p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8SEeKn7Il15a1t0OkJgP76vQFn6ZsgT0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "882230825715-j0iqu7giijkfpgj1iigla038s8jdm84p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

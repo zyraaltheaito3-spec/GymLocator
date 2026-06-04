@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">Gym Locator</string>
+    <string name="tagline">Find. Compare. Train.</string>
+
+    <string name="role_user_title">I\'m here to train</string>
+    <string name="role_user_desc">Browse gyms, compare prices, save favorites.</string>
+    <string name="role_owner_title">I own a gym</string>
+    <string name="role_owner_desc">List your gym, manage fees and promos.</string>
+
+    <string name="welcome_back">Welcome back</string>
+    <string name="create_account">Create your account</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full name</string>
+    <string name="sign_in">Sign in</string>
+    <string name="register">Register</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="no_account_register">No account? Register</string>
+    <string name="have_account_sign_in">Have an account? Sign in</string>
+
+    <string name="nav_map">Map</string>
+    <string name="nav_list">List</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="search_gyms_hint">Search Calaca gyms…</string>
+    <string name="my_location">My location</string>
+
+    <string name="daily">Daily</string>
+    <string name="monthly">Monthly</string>
+    <string name="annual">Annual</string>
+    <string name="hours">Hours</string>
+    <string name="amenities">Amenities</string>
+    <string name="reviews">Reviews</string>
+    <string name="see_all">See all</string>
+    <string name="get_directions">Get Directions</string>
+    <string name="verified">Verified</string>
+
+    <string name="filter_daily_fee">Daily fee (PHP)</string>
+    <string name="filter_distance">Distance (km)</string>
+    <string name="apply_filters">Apply Filters</string>
+
+    <string name="no_favorites_yet">No favorites yet</string>
+    <string name="browse_gyms">Browse gyms</string>
+
+    <string name="settings_account">Account</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_help">Help</string>
+    <string name="settings_about">About</string>
+    <string name="settings_sign_out">Sign Out</string>
+
+    <string name="owner_dashboard">Owner Dashboard</string>
+    <string name="profile_views">Profile Views</string>
+    <string name="saves">Saves</string>
+    <string name="direction_clicks">Direction Clicks</string>
+    <string name="my_gym">My Gym</string>
+    <string name="update_fees">Update Fees</string>
+    <string name="promo_banner">Promo Banner</string>
+    <string name="add_gym">Add Your Gym</string>
+    <string name="step_basic_info">Step 1 · Basic Info</string>
+    <string name="step_location">Step 2 · Location</string>
+    <string name="step_photos">Step 3 · Photos</string>
+    <string name="step_fees">Step 4 · Fees</string>
+    <string name="step_amenities">Step 5 · Amenities</string>
+    <string name="step_submit">Step 6 · Submit</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="submit">Submit</string>
+    <string name="save">Save</string>
+    <string name="upload_business_permit">Upload business permit</string>
+    <string name="upload_gym_front">Upload gym front photo</string>
+    <string name="status_pending">PENDING</string>
+    <string name="status_verified">VERIFIED</string>
+    <string name="status_rejected">REJECTED</string>
+
+    <string name="account_title">Account</string>
+    <string name="display_name">Display name</string>
+    <string name="current_role">Current role</string>
+    <string name="switch_to_owner">Switch to Owner mode</string>
+    <string name="switch_to_user">Switch to User mode</string>
+    <string name="role_user">USER · I\'m here to train</string>
+    <string name="role_owner">OWNER · I run a gym</string>
+
+    <string name="notifications_title">Notifications</string>
+    <string name="notif_new_gyms">New gyms near me</string>
+    <string name="notif_promos">Promos from favorites</string>
+    <string name="notif_fee_changes">Fee changes</string>
+
+    <string name="help_title">Help &amp; FAQ</string>
+    <string name="about_title">About Gym Locator</string>
+    <string name="about_tagline">Find. Compare. Train.</string>
+    <string name="about_blurb">Gym Locator helps the Calaca City community find nearby gyms, compare daily/monthly fees, and discover the best fit for their training. Owners can list and verify their gym.</string>
+    <string name="version_label">Version</string>
+
+    <string name="open_owner_dashboard">Open Owner Dashboard</string>
+    <string name="browse_gyms_as_user">Browse gyms (user view)</string>
+</resources>
